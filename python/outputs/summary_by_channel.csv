@@ -1,0 +1,7 @@
+channel,txn_count,share_pct,gross_volume_inr
+ATM,769,22.62,6300886.09
+Branch,403,11.85,4606492.93
+Mobile App,393,11.56,4406545.73
+Online Banking,655,19.26,10350781.36
+POS Terminal,370,10.88,5004121.93
+UPI,810,23.82,8617840.66

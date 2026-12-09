@@ -1,0 +1,75 @@
+transaction_id,customer_id,transaction_date,transaction_type,channel,account_type,amount,currency,status,abs_amount,flow_direction,year_month,city,customer_segment,age,gender,z_score
+TXN000689,CUST0065,2025-10-01 11:11:00,Deposit,Online Banking,Salary,937621.23,INR,Completed,937621.23,Inflow (+),2025-10,Kolkata,Mass Retail,39,Male,29.871561282464437
+TXN002105,CUST0115,2025-04-30 00:57:00,Deposit,Online Banking,Savings,679216.19,INR,Completed,679216.19,Inflow (+),2025-04,Kolkata,Senior Citizen,31,Female,21.536346234330658
+TXN003312,CUST0237,2025-06-12 03:58:00,Withdrawal,ATM,Salary,-641565.4,INR,Completed,641565.4,Outflow (-),2025-06,Mumbai,Mass Retail,33,Female,20.321867478877113
+TXN001340,CUST0052,2025-07-04 23:27:00,Bill Payment,Mobile App,Savings,-639549.49,INR,Completed,639549.49,Outflow (-),2025-07,Bengaluru,Senior Citizen,60,Female,20.25684148957101
+TXN002890,CUST0033,2025-04-13 03:20:00,Deposit,ATM,Current,628500.18,INR,Completed,628500.18,Inflow (+),2025-04,Delhi,Mass Retail,28,Female,19.900430581395632
+TXN000142,CUST0175,2025-08-27 03:06:00,POS Purchase,POS Terminal,Salary,-507910.03,INR,Completed,507910.03,Outflow (-),2025-08,Kolkata,Mass Retail,40,Female,16.010627066198293
+TXN001465,CUST0148,2025-02-06 21:50:00,Deposit,ATM,Savings,240303.63,INR,Completed,240303.63,Inflow (+),2025-02,Kolkata,Affluent,66,Male,7.378609315085904
+TXN001932,CUST0034,2025-04-19 08:11:00,Deposit,Branch,Savings,190800.77,INR,Completed,190800.77,Inflow (+),2025-04,Mumbai,Mass Retail,49,Male,5.781825507782225
+TXN000258,CUST0169,2025-09-28 02:10:00,Deposit,Online Banking,Savings,164342.38,INR,Completed,164342.38,Inflow (+),2025-09,Pune,Senior Citizen,52,Female,4.92837322806898
+TXN001679,CUST0202,2025-01-09 01:23:00,Deposit,Online Banking,Salary,136311.54,INR,Completed,136311.54,Inflow (+),2025-01,Kolkata,Mass Retail,42,Female,4.024199379989894
+TXN003112,CUST0095,2025-06-17 23:40:00,Deposit,ATM,Current,133462.88,INR,Completed,133462.88,Inflow (+),2025-06,Pune,Mass Retail,23,Male,3.932311877722072
+TXN000499,CUST0017,2025-03-14 13:48:00,Deposit,Online Banking,Savings,110214.04,INR,Completed,110214.04,Inflow (+),2025-03,Mumbai,Corporate,52,Female,3.182388110679236
+TXN003273,CUST0102,2025-01-02 00:30:00,Deposit,Online Banking,Salary,106328.9,INR,Completed,106328.9,Inflow (+),2025-01,Bengaluru,Mass Retail,57,Male,3.0570675000901146
+TXN000132,CUST0077,2025-02-28 14:51:00,Deposit,ATM,Current,105834.52,INR,Completed,105834.52,Inflow (+),2025-02,Mumbai,Affluent,69,Female,3.0411205835148944
+TXN000594,CUST0148,2025-10-07 12:26:00,Deposit,Branch,Savings,105693.26,INR,Completed,105693.26,Inflow (+),2025-10,Kolkata,Affluent,66,Male,3.036564045152874
+TXN001240,CUST0248,2025-12-01 23:52:00,Deposit,ATM,Current,96346.94,INR,Completed,96346.94,Inflow (+),2025-12,Hyderabad,Mass Retail,40,Male,2.73508545515063
+TXN003235,CUST0069,2025-11-27 20:44:00,Deposit,Online Banking,Savings,93471.16,INR,Completed,93471.16,Inflow (+),2025-11,Bengaluru,Mass Retail,29,Female,2.6423231594495777
+TXN000002,CUST0202,2025-08-30 04:46:00,Deposit,UPI,Salary,91239.84,INR,Completed,91239.84,Inflow (+),2025-08,Kolkata,Mass Retail,42,Female,2.5703488200899356
+TXN000605,CUST0199,2025-11-16 05:20:00,Deposit,Branch,Savings,90925.08,INR,Completed,90925.08,Inflow (+),2025-11,Kolkata,Affluent,66,Male,2.560195797190109
+TXN001690,CUST0181,2025-04-14 15:31:00,Deposit,Branch,Current,90454.78,INR,Completed,90454.78,Inflow (+),2025-04,Kolkata,Mass Retail,44,Male,2.545025614607226
+TXN002040,CUST0158,2025-09-27 21:42:00,Deposit,Online Banking,Savings,89655.36,INR,Completed,89655.36,Inflow (+),2025-09,Bengaluru,Mass Retail,45,Female,2.5192392072918763
+TXN000250,CUST0206,2025-05-02 09:46:00,Deposit,Online Banking,Savings,87907.89,INR,Completed,87907.89,Inflow (+),2025-05,Bengaluru,Mass Retail,70,Male,2.4628721246677823
+TXN001331,CUST0219,2025-12-22 11:54:00,Deposit,UPI,Savings,86129.22,INR,Completed,86129.22,Inflow (+),2025-12,Bengaluru,Affluent,68,Female,2.4054986425187344
+TXN000656,CUST0069,2025-03-26 10:04:00,Deposit,Online Banking,Savings,84925.93,INR,Completed,84925.93,Inflow (+),2025-03,Bengaluru,Mass Retail,29,Female,2.366684844942383
+TXN002296,CUST0161,2025-03-03 22:38:00,Deposit,UPI,Current,83632.68,INR,Completed,83632.68,Inflow (+),2025-03,Delhi,Corporate,41,Female,2.324969262069081
+TXN000598,CUST0066,2025-04-01 03:10:00,Transfer,Online Banking,Current,-82342.46,INR,Completed,82342.46,Outflow (-),2025-04,Bengaluru,Mass Retail,51,Female,2.283351416072721
+TXN001720,CUST0138,2025-11-06 17:26:00,Deposit,Online Banking,Savings,81977.3,INR,Completed,81977.3,Inflow (+),2025-11,Bengaluru,Affluent,34,Female,2.271572670863353
+TXN000466,CUST0136,2025-12-13 21:01:00,Deposit,UPI,Savings,78993.8,INR,Completed,78993.8,Inflow (+),2025-12,Bengaluru,Senior Citizen,60,Male,2.1753357162896068
+TXN000308,CUST0045,2025-05-07 09:49:00,Deposit,Online Banking,Savings,76150.14,INR,Completed,76150.14,Inflow (+),2025-05,Mumbai,Student,21,Male,2.0836094959969373
+TXN001242,CUST0189,2025-10-24 19:18:00,Transfer,Mobile App,Savings,-75767.92,INR,Completed,75767.92,Outflow (-),2025-10,Kolkata,Student,26,Male,2.0712804566883474
+TXN003240,CUST0099,2025-06-03 22:11:00,Deposit,Branch,Savings,74472.71,INR,Completed,74472.71,Inflow (+),2025-06,Chennai,Senior Citizen,35,Female,2.0295016512807855
+TXN002901,CUST0035,2025-08-08 01:55:00,Deposit,ATM,Savings,73893.95,INR,Completed,73893.95,Inflow (+),2025-08,Bengaluru,Mass Retail,53,Male,2.0108329400928846
+TXN000032,CUST0029,2025-04-07 09:49:00,Deposit,ATM,Savings,68980.38,INR,Completed,68980.38,Inflow (+),2025-04,Kolkata,Mass Retail,59,Female,1.8523388851624598
+TXN000751,CUST0088,2025-06-02 14:25:00,Deposit,Online Banking,Current,68139.88,INR,Completed,68139.88,Inflow (+),2025-06,Hyderabad,Affluent,23,Female,1.8252273851392542
+TXN002101,CUST0039,2025-07-22 07:24:00,Deposit,UPI,Savings,67996.43,INR,Completed,67996.43,Inflow (+),2025-07,Pune,Mass Retail,69,Male,1.8206002052721166
+TXN000419,CUST0249,2025-11-23 14:06:00,Deposit,Online Banking,Salary,65729.68,INR,Completed,65729.68,Inflow (+),2025-11,Hyderabad,Mass Retail,33,Female,1.747483021836541
+TXN003019,CUST0164,2025-05-10 09:44:00,Deposit,Online Banking,Salary,65343.58,INR,Completed,65343.58,Inflow (+),2025-05,Mumbai,Senior Citizen,68,Male,1.7350288277152328
+TXN002038,CUST0099,2025-11-05 22:12:00,Transfer,Mobile App,Savings,59749.85,INR,Completed,59749.85,Inflow (+),2025-11,Chennai,Senior Citizen,35,Female,1.554595263140806
+TXN000771,CUST0111,2025-09-28 02:56:00,Transfer,UPI,Current,-58928.51,INR,Completed,58928.51,Outflow (-),2025-09,Mumbai,Mass Retail,21,Female,1.5281017956463865
+TXN001101,CUST0064,2025-05-12 22:27:00,Deposit,Branch,Savings,58286.41,INR,Completed,58286.41,Inflow (+),2025-05,Chennai,Student,55,Male,1.5073899643972488
+TXN001975,CUST0120,2025-12-12 21:55:00,Deposit,ATM,Current,57692.61,INR,Completed,57692.61,Inflow (+),2025-12,Mumbai,Senior Citizen,71,Male,1.488236117028088
+TXN002149,CUST0101,2025-11-16 20:01:00,Deposit,UPI,Savings,57626.65,INR,Completed,57626.65,Inflow (+),2025-11,Chennai,Mass Retail,67,Male,1.4861084852118709
+TXN001984,CUST0225,2025-12-18 18:29:00,Deposit,Branch,Current,57391.42,INR,Completed,57391.42,Inflow (+),2025-12,Hyderabad,Mass Retail,57,Female,1.4785208134088266
+TXN003110,CUST0162,2025-10-11 08:07:00,Deposit,Online Banking,Current,56602.39,INR,Completed,56602.39,Inflow (+),2025-10,Kolkata,Mass Retail,35,Female,1.4530695500378452
+TXN000997,CUST0125,2025-06-17 21:01:00,Deposit,Online Banking,Current,55806.4,INR,Completed,55806.4,Inflow (+),2025-06,Delhi,Student,71,Female,1.427393782157451
+TXN000813,CUST0161,2025-06-01 03:50:00,Transfer,UPI,Current,55590.38,INR,Completed,55590.38,Inflow (+),2025-06,Delhi,Corporate,41,Female,1.420425755702944
+TXN001799,CUST0242,2025-06-21 21:45:00,Deposit,Branch,Salary,55475.55,INR,Completed,55475.55,Inflow (+),2025-06,Delhi,Senior Citizen,56,Female,1.4167217538615824
+TXN002537,CUST0127,2025-04-21 04:49:00,Deposit,Branch,Salary,55214.89,INR,Completed,55214.89,Inflow (+),2025-04,Kolkata,Corporate,38,Female,1.4083138019329102
+TXN000307,CUST0138,2025-09-13 11:48:00,Transfer,Mobile App,Savings,54583.18,INR,Completed,54583.18,Inflow (+),2025-09,Bengaluru,Affluent,34,Female,1.3879371146281403
+TXN002916,CUST0236,2025-05-12 23:10:00,Deposit,UPI,Savings,54399.33,INR,Completed,54399.33,Inflow (+),2025-05,Mumbai,Senior Citizen,31,Female,1.3820067764017676
+TXN003134,CUST0111,2025-09-29 12:33:00,Deposit,UPI,Current,54266.2,INR,Completed,54266.2,Inflow (+),2025-09,Mumbai,Mass Retail,21,Female,1.3777124825313458
+TXN000336,CUST0099,2025-07-27 07:46:00,Deposit,Branch,Savings,54117.82,INR,Completed,54117.82,Inflow (+),2025-07,Chennai,Senior Citizen,35,Female,1.3729262786367078
+TXN002636,CUST0112,2025-04-17 21:46:00,Deposit,UPI,Savings,53716.19,INR,Completed,53716.19,Inflow (+),2025-04,Mumbai,Affluent,53,Male,1.3599711427005745
+TXN003496,CUST0154,2025-02-11 12:27:00,Deposit,Online Banking,Savings,53345.41,INR,Completed,53345.41,Inflow (+),2025-02,Bengaluru,Mass Retail,21,Male,1.3480111165511348
+TXN000564,CUST0042,2025-02-11 19:08:00,Deposit,Online Banking,Current,52626.9,INR,Completed,52626.9,Inflow (+),2025-02,Kolkata,Mass Retail,60,Male,1.32483457415771
+TXN001660,CUST0124,2025-12-10 18:11:00,Deposit,Online Banking,Savings,52522.14,INR,Completed,52522.14,Inflow (+),2025-12,Bengaluru,Senior Citizen,49,Female,1.3214553942143061
+TXN000562,CUST0237,2025-02-24 19:51:00,Deposit,UPI,Salary,51079.69,INR,Completed,51079.69,Inflow (+),2025-02,Mumbai,Mass Retail,33,Female,1.2749271572024408
+TXN000717,CUST0231,2025-11-23 05:31:00,Transfer,Mobile App,Savings,-50777.45,INR,Completed,50777.45,Outflow (-),2025-11,Delhi,Mass Retail,70,Male,1.265177984368397
+TXN002853,CUST0205,2025-04-22 22:46:00,Deposit,Online Banking,Current,50696.41,INR,Completed,50696.41,Inflow (+),2025-04,Bengaluru,Senior Citizen,66,Male,1.2625639261151187
+TXN000434,CUST0112,2025-10-28 12:48:00,Deposit,Online Banking,Savings,50441.19,INR,Completed,50441.19,Inflow (+),2025-10,Mumbai,Affluent,53,Male,1.2543314489754132
+TXN002625,CUST0014,2025-09-23 12:21:00,Transfer,UPI,Savings,49945.1,INR,Completed,49945.1,Inflow (+),2025-09,Kolkata,Mass Retail,32,Male,1.2383293739646908
+TXN001664,CUST0034,2025-09-19 12:48:00,Deposit,Branch,Savings,48558.04,INR,Completed,48558.04,Inflow (+),2025-09,Mumbai,Mass Retail,49,Male,1.1935878186735693
+TXN000727,CUST0046,2025-11-08 06:53:00,Transfer,UPI,Savings,-47856.98,INR,Completed,47856.98,Outflow (-),2025-11,Delhi,Mass Retail,22,Male,1.1709741503734286
+TXN000326,CUST0095,2025-12-06 11:22:00,Deposit,Online Banking,Current,47697.15,INR,Completed,47697.15,Inflow (+),2025-12,Pune,Mass Retail,23,Male,1.1658186107556903
+TXN003194,CUST0186,2025-02-06 06:05:00,Deposit,Online Banking,Salary,47694.55,INR,Completed,47694.55,Inflow (+),2025-02,Kolkata,Mass Retail,71,Female,1.1657347441286108
+TXN000962,CUST0086,2025-10-22 22:03:00,Deposit,ATM,Savings,47501.54,INR,Completed,47501.54,Inflow (+),2025-10,Mumbai,Corporate,39,Male,1.1595089373237577
+TXN001072,CUST0194,2025-04-21 17:00:00,Deposit,UPI,Salary,46293.09,INR,Completed,46293.09,Inflow (+),2025-04,Mumbai,Mass Retail,46,Male,1.1205286967490486
+TXN000394,CUST0011,2025-10-21 01:42:00,Deposit,Online Banking,Savings,45297.58,INR,Completed,45297.58,Inflow (+),2025-10,Bengaluru,Mass Retail,46,Female,1.0884171329321526
+TXN000912,CUST0124,2025-01-19 00:39:00,Deposit,Branch,Savings,45149.17,INR,Completed,45149.17,Inflow (+),2025-01,Bengaluru,Senior Citizen,49,Female,1.0836299613456635
+TXN003016,CUST0063,2025-06-06 01:00:00,Deposit,Online Banking,Current,44464.44,INR,Completed,44464.44,Inflow (+),2025-06,Chennai,Mass Retail,59,Female,1.0615430399763721
+TXN002173,CUST0021,2025-10-04 07:00:00,Deposit,UPI,Savings,44332.64,INR,Completed,44332.64,Inflow (+),2025-10,Kolkata,Mass Retail,33,Female,1.0572916471113412
+TXN001558,CUST0135,2025-12-04 12:21:00,Deposit,ATM,Savings,44299.39,INR,Completed,44299.39,Inflow (+),2025-12,Pune,Affluent,41,Male,1.0562191219765742
+TXN002422,CUST0142,2025-12-18 10:37:00,Deposit,Branch,Savings,43784.05,INR,Completed,43784.05,Inflow (+),2025-12,Kolkata,Mass Retail,71,Female,1.0395961113615133
+TXN002312,CUST0212,2025-04-08 13:25:00,Transfer,Mobile App,Savings,-43400.58,INR,Completed,43400.58,Outflow (-),2025-04,Bengaluru,Affluent,33,Male,1.0272267515591353

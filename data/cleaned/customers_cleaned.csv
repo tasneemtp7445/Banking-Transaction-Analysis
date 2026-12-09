@@ -1,0 +1,251 @@
+customer_id,full_name,age,gender,city,account_type,customer_segment,account_open_date,opening_balance_inr
+CUST0001,Customer_0001,59,Female,Kolkata,Salary,Affluent,2025-03-06,43218.66
+CUST0002,Customer_0002,31,Male,Mumbai,Savings,Senior Citizen,2021-11-11,242627.91
+CUST0003,Customer_0003,64,Female,Kolkata,NRI,Affluent,2021-11-06,133565.33
+CUST0004,Customer_0004,64,Male,Bengaluru,Savings,Mass Retail,2023-08-06,94758.65
+CUST0005,Customer_0005,67,Female,Mumbai,NRI,Affluent,2021-05-19,153848.49
+CUST0006,Customer_0006,41,Male,Kolkata,Salary,Affluent,2023-05-21,8911.73
+CUST0007,Customer_0007,22,Female,Mumbai,Savings,Affluent,2025-06-01,227783.5
+CUST0008,Customer_0008,56,Male,Delhi,Savings,Mass Retail,2021-05-27,242548.23
+CUST0009,Customer_0009,46,Male,Mumbai,Salary,Senior Citizen,2021-12-19,26680.66
+CUST0010,Customer_0010,43,Female,Pune,Salary,Senior Citizen,2023-02-08,208040.69
+CUST0011,Customer_0011,46,Female,Bengaluru,Savings,Mass Retail,2025-05-02,8830.92
+CUST0012,Customer_0012,29,Female,Kolkata,Savings,Student,2023-11-21,179278.78
+CUST0013,Customer_0013,55,Female,Kolkata,Savings,Mass Retail,2025-02-21,213259.45
+CUST0014,Customer_0014,32,Male,Kolkata,Savings,Mass Retail,2025-03-29,149867.96
+CUST0015,Customer_0015,42,Female,Mumbai,Savings,Senior Citizen,2022-09-11,142512.91
+CUST0016,Customer_0016,34,Male,Bengaluru,Savings,Mass Retail,2021-06-12,54421.2
+CUST0017,Customer_0017,52,Female,Mumbai,Savings,Corporate,2021-08-05,153082.26
+CUST0018,Customer_0018,35,Female,Kolkata,Savings,Mass Retail,2022-06-22,220714.62
+CUST0019,Customer_0019,62,Female,Bengaluru,Salary,Student,2021-03-09,107044.94
+CUST0020,Customer_0020,31,Male,Kolkata,Savings,Corporate,2021-08-27,60844.11
+CUST0021,Customer_0021,33,Female,Kolkata,Savings,Mass Retail,2022-02-03,34367.01
+CUST0022,Customer_0022,64,Male,Kolkata,Savings,Affluent,2022-05-26,20898.6
+CUST0023,Customer_0023,32,Male,Bengaluru,Savings,Mass Retail,2022-06-27,70361.35
+CUST0024,Customer_0024,22,Male,Kolkata,Savings,Corporate,2021-08-09,171772.84
+CUST0025,Customer_0025,64,Male,Bengaluru,Current,Mass Retail,2022-03-16,63221.2
+CUST0026,Customer_0026,58,Male,Bengaluru,Current,Affluent,2023-06-15,200594.56
+CUST0027,Customer_0027,29,Male,Kolkata,Savings,Affluent,2022-11-24,58959.06
+CUST0028,Customer_0028,46,Male,Kolkata,Current,Mass Retail,2022-12-20,102405.15
+CUST0029,Customer_0029,59,Female,Kolkata,Savings,Mass Retail,2025-02-05,137654.75
+CUST0030,Customer_0030,62,Male,Delhi,Salary,Affluent,2021-02-21,68903.15
+CUST0031,Customer_0031,21,Male,Chennai,Salary,Affluent,2025-06-27,73323.48
+CUST0032,Customer_0032,39,Female,Chennai,Salary,Senior Citizen,2023-10-17,25614.29
+CUST0033,Customer_0033,28,Female,Delhi,Current,Mass Retail,2021-05-31,167557.93
+CUST0034,Customer_0034,49,Male,Mumbai,Savings,Mass Retail,2022-11-22,59945.98
+CUST0035,Customer_0035,53,Male,Bengaluru,Savings,Mass Retail,2021-08-20,213059.74
+CUST0036,Customer_0036,37,Male,Bengaluru,Savings,Affluent,2022-08-25,64777.46
+CUST0037,Customer_0037,58,Female,Bengaluru,Salary,Mass Retail,2021-12-13,128146.09
+CUST0038,Customer_0038,48,Female,Chennai,Savings,Affluent,2021-04-18,10957.41
+CUST0039,Customer_0039,69,Male,Pune,Savings,Mass Retail,2024-02-04,95688.88
+CUST0040,Customer_0040,61,Female,Mumbai,Current,Affluent,2023-08-06,213987.32
+CUST0041,Customer_0041,41,Male,Kolkata,Savings,Mass Retail,2023-12-18,175527.3
+CUST0042,Customer_0042,60,Male,Kolkata,Current,Mass Retail,2025-02-01,77346.19
+CUST0043,Customer_0043,46,Female,Delhi,Current,Mass Retail,2021-05-27,77644.99
+CUST0044,Customer_0044,46,Female,Chennai,Salary,Affluent,2025-05-31,200582.32
+CUST0045,Customer_0045,21,Male,Mumbai,Savings,Student,2022-04-26,97017.82
+CUST0046,Customer_0046,22,Male,Delhi,Savings,Mass Retail,2022-03-10,75202.61
+CUST0047,Customer_0047,42,Male,Kolkata,Savings,Affluent,2023-11-01,132949.6
+CUST0048,Customer_0048,64,Female,Mumbai,Salary,Mass Retail,2021-10-01,137455.6
+CUST0049,Customer_0049,60,Female,Pune,Savings,Mass Retail,2023-09-18,102711.12
+CUST0050,Customer_0050,39,Male,Kolkata,Savings,Corporate,2023-05-07,109937.05
+CUST0051,Customer_0051,32,Male,Kolkata,Savings,Mass Retail,2022-05-21,180076.0
+CUST0052,Customer_0052,60,Female,Bengaluru,Savings,Senior Citizen,2023-12-03,154871.58
+CUST0053,Customer_0053,23,Male,Mumbai,Salary,Mass Retail,2022-02-08,16270.65
+CUST0054,Customer_0054,69,Male,Pune,Savings,Mass Retail,2024-03-19,125445.89
+CUST0055,Customer_0055,59,Male,Mumbai,Current,Mass Retail,2022-06-08,16099.48
+CUST0056,Customer_0056,51,Male,Pune,Savings,Affluent,2024-02-06,155883.54
+CUST0057,Customer_0057,36,Female,Kolkata,Current,Corporate,2023-08-16,145474.93
+CUST0058,Customer_0058,53,Male,Bengaluru,Salary,Mass Retail,2021-07-26,164613.77
+CUST0059,Customer_0059,63,Male,Kolkata,Savings,Mass Retail,2024-02-23,156472.2
+CUST0060,Customer_0060,43,Male,Mumbai,Salary,Mass Retail,2024-05-14,68870.16
+CUST0061,Customer_0061,27,Male,Delhi,Current,Student,2021-07-23,107396.78
+CUST0062,Customer_0062,56,Male,Delhi,Salary,Corporate,2021-03-17,96144.43
+CUST0063,Customer_0063,59,Female,Chennai,Current,Mass Retail,2021-04-09,186277.65
+CUST0064,Customer_0064,55,Male,Chennai,Savings,Student,2021-10-09,77920.62
+CUST0065,Customer_0065,39,Male,Kolkata,Salary,Mass Retail,2024-04-07,239416.22
+CUST0066,Customer_0066,51,Female,Bengaluru,Current,Mass Retail,2022-06-09,152598.03
+CUST0067,Customer_0067,41,Female,Hyderabad,Salary,Mass Retail,2022-08-05,243690.81
+CUST0068,Customer_0068,34,Female,Mumbai,Salary,Mass Retail,2023-09-17,242319.73
+CUST0069,Customer_0069,29,Female,Bengaluru,Savings,Mass Retail,2022-04-01,22826.94
+CUST0070,Customer_0070,70,Female,Kolkata,Savings,Mass Retail,2021-05-08,216468.94
+CUST0071,Customer_0071,42,Female,Pune,NRI,Senior Citizen,2022-07-08,178504.39
+CUST0072,Customer_0072,39,Female,Bengaluru,Savings,Corporate,2025-05-28,111440.7
+CUST0073,Customer_0073,65,Male,Mumbai,Savings,Mass Retail,2023-03-30,206583.64
+CUST0074,Customer_0074,59,Female,Bengaluru,NRI,Mass Retail,2021-09-12,25308.37
+CUST0075,Customer_0075,53,Male,Pune,Savings,Corporate,2023-04-13,223330.06
+CUST0076,Customer_0076,41,Female,Kolkata,Current,Corporate,2021-08-10,45722.78
+CUST0077,Customer_0077,69,Female,Mumbai,Current,Affluent,2023-09-19,185589.67
+CUST0078,Customer_0078,31,Male,Pune,Salary,Affluent,2023-09-07,87236.72
+CUST0079,Customer_0079,48,Female,Mumbai,Savings,Mass Retail,2023-02-18,243726.73
+CUST0080,Customer_0080,47,Female,Bengaluru,Savings,Student,2023-07-05,71384.62
+CUST0081,Customer_0081,33,Female,Hyderabad,Salary,Senior Citizen,2024-04-12,25273.36
+CUST0082,Customer_0082,50,Female,Kolkata,Savings,Mass Retail,2022-07-13,122690.67
+CUST0083,Customer_0083,67,Male,Bengaluru,Savings,Corporate,2023-05-03,144424.96
+CUST0084,Customer_0084,53,Male,Mumbai,Savings,Mass Retail,2024-02-04,174470.03
+CUST0085,Customer_0085,25,Female,Pune,Current,Senior Citizen,2023-08-29,190484.89
+CUST0086,Customer_0086,39,Male,Mumbai,Savings,Corporate,2023-07-20,55770.77
+CUST0087,Customer_0087,21,Female,Bengaluru,Savings,Mass Retail,2025-02-02,127050.47
+CUST0088,Customer_0088,23,Female,Hyderabad,Current,Affluent,2023-06-04,103853.3
+CUST0089,Customer_0089,68,Male,Mumbai,Salary,Affluent,2025-04-22,57176.22
+CUST0090,Customer_0090,58,Female,Pune,Current,Affluent,2021-10-16,112181.36
+CUST0091,Customer_0091,54,Male,Bengaluru,Salary,Mass Retail,2023-06-08,133282.56
+CUST0092,Customer_0092,37,Female,Kolkata,Salary,Affluent,2021-04-26,21227.81
+CUST0093,Customer_0093,25,Female,Bengaluru,Savings,Affluent,2025-03-17,36575.53
+CUST0094,Customer_0094,36,Male,Kolkata,Current,Mass Retail,2024-09-28,224713.16
+CUST0095,Customer_0095,23,Male,Pune,Current,Mass Retail,2022-09-11,89545.24
+CUST0096,Customer_0096,62,Male,Kolkata,Savings,Affluent,2024-07-25,224083.23
+CUST0097,Customer_0097,69,Male,Delhi,Savings,Senior Citizen,2022-05-18,173507.26
+CUST0098,Customer_0098,50,Male,Mumbai,Savings,Student,2025-06-28,188323.62
+CUST0099,Customer_0099,35,Female,Chennai,Savings,Senior Citizen,2025-04-19,118321.01
+CUST0100,Customer_0100,65,Male,Kolkata,Savings,Senior Citizen,2022-12-30,130360.97
+CUST0101,Customer_0101,67,Male,Chennai,Savings,Mass Retail,2022-03-08,70964.59
+CUST0102,Customer_0102,57,Male,Bengaluru,Salary,Mass Retail,2025-03-02,34341.72
+CUST0103,Customer_0103,37,Male,Mumbai,Savings,Affluent,2022-04-23,26295.47
+CUST0104,Customer_0104,67,Female,Bengaluru,Current,Affluent,2021-03-11,74525.1
+CUST0105,Customer_0105,26,Female,Bengaluru,Savings,Affluent,2021-09-04,63120.56
+CUST0106,Customer_0106,42,Male,Mumbai,Savings,Student,2021-06-27,74848.32
+CUST0107,Customer_0107,51,Male,Hyderabad,Savings,Mass Retail,2024-11-19,245682.76
+CUST0108,Customer_0108,51,Female,Bengaluru,Salary,Mass Retail,2025-03-10,68186.19
+CUST0109,Customer_0109,58,Female,Chennai,Current,Affluent,2021-07-08,210452.73
+CUST0110,Customer_0110,25,Male,Mumbai,Savings,Affluent,2025-03-15,134810.81
+CUST0111,Customer_0111,21,Female,Mumbai,Current,Mass Retail,2023-03-14,135484.41
+CUST0112,Customer_0112,53,Male,Mumbai,Savings,Affluent,2023-01-20,83976.69
+CUST0113,Customer_0113,22,Male,Kolkata,Savings,Mass Retail,2023-01-07,120536.17
+CUST0114,Customer_0114,55,Male,Chennai,Salary,Corporate,2024-08-06,233569.83
+CUST0115,Customer_0115,31,Female,Kolkata,Savings,Senior Citizen,2022-12-31,16783.19
+CUST0116,Customer_0116,49,Male,Hyderabad,Savings,Mass Retail,2023-07-12,50669.22
+CUST0117,Customer_0117,39,Female,Bengaluru,Savings,Student,2025-04-08,172330.61
+CUST0118,Customer_0118,28,Male,Mumbai,Savings,Mass Retail,2022-08-24,112492.45
+CUST0119,Customer_0119,53,Male,Chennai,Savings,Affluent,2025-03-24,157938.31
+CUST0120,Customer_0120,71,Male,Mumbai,Current,Senior Citizen,2021-05-04,199536.17
+CUST0121,Customer_0121,49,Male,Delhi,Current,Corporate,2021-07-02,81371.91
+CUST0122,Customer_0122,57,Female,Kolkata,Savings,Senior Citizen,2024-02-05,219807.58
+CUST0123,Customer_0123,53,Male,Bengaluru,Savings,Affluent,2022-12-01,102335.39
+CUST0124,Customer_0124,49,Female,Bengaluru,Savings,Senior Citizen,2021-08-01,162081.17
+CUST0125,Customer_0125,71,Female,Delhi,Current,Student,2022-01-05,227570.39
+CUST0126,Customer_0126,58,Male,Mumbai,Savings,Affluent,2024-11-30,148626.31
+CUST0127,Customer_0127,38,Female,Kolkata,Salary,Corporate,2024-07-15,230093.88
+CUST0128,Customer_0128,25,Female,Delhi,Savings,Affluent,2021-09-03,21885.78
+CUST0129,Customer_0129,71,Female,Pune,Salary,Affluent,2023-04-14,62796.98
+CUST0130,Customer_0130,46,Female,Kolkata,Salary,Student,2023-12-17,60711.93
+CUST0131,Customer_0131,35,Male,Kolkata,Savings,Student,2025-03-11,152911.78
+CUST0132,Customer_0132,55,Male,Bengaluru,Salary,Mass Retail,2022-02-18,122805.06
+CUST0133,Customer_0133,47,Male,Kolkata,Savings,Mass Retail,2023-09-11,146519.83
+CUST0134,Customer_0134,26,Male,Mumbai,Salary,Mass Retail,2023-09-09,8208.14
+CUST0135,Customer_0135,41,Male,Pune,Savings,Affluent,2024-07-29,25910.67
+CUST0136,Customer_0136,60,Male,Bengaluru,Savings,Senior Citizen,2022-11-27,225023.3
+CUST0137,Customer_0137,52,Male,Bengaluru,Savings,Student,2022-08-28,21098.62
+CUST0138,Customer_0138,34,Female,Bengaluru,Savings,Affluent,2022-02-06,142111.88
+CUST0139,Customer_0139,24,Male,Chennai,Salary,Mass Retail,2021-06-15,224870.45
+CUST0140,Customer_0140,54,Male,Kolkata,Savings,Senior Citizen,2021-10-02,104956.2
+CUST0141,Customer_0141,23,Male,Delhi,Savings,Mass Retail,2022-01-20,144513.66
+CUST0142,Customer_0142,71,Female,Kolkata,Savings,Mass Retail,2022-06-30,152783.36
+CUST0143,Customer_0143,66,Female,Mumbai,Current,Mass Retail,2023-07-02,84377.56
+CUST0144,Customer_0144,38,Male,Kolkata,Savings,Mass Retail,2021-08-31,219728.8
+CUST0145,Customer_0145,49,Male,Chennai,Salary,Mass Retail,2023-06-21,207151.3
+CUST0146,Customer_0146,23,Female,Kolkata,Current,Mass Retail,2023-01-13,111851.0
+CUST0147,Customer_0147,64,Male,Pune,Salary,Mass Retail,2022-04-11,124420.64
+CUST0148,Customer_0148,66,Male,Kolkata,Savings,Affluent,2024-02-01,137700.38
+CUST0149,Customer_0149,65,Male,Kolkata,Current,Mass Retail,2023-09-09,133794.09
+CUST0150,Customer_0150,65,Female,Delhi,Salary,Affluent,2025-05-25,146246.54
+CUST0151,Customer_0151,58,Male,Mumbai,Savings,Senior Citizen,2024-07-29,38536.98
+CUST0152,Customer_0152,51,Female,Bengaluru,Current,Senior Citizen,2024-04-07,145457.12
+CUST0153,Customer_0153,37,Male,Mumbai,Savings,Mass Retail,2022-09-20,239863.66
+CUST0154,Customer_0154,21,Male,Bengaluru,Savings,Mass Retail,2021-11-24,112112.38
+CUST0155,Customer_0155,56,Female,Mumbai,Current,Affluent,2023-10-22,238751.3
+CUST0156,Customer_0156,42,Female,Kolkata,Savings,Mass Retail,2022-01-15,17599.32
+CUST0157,Customer_0157,65,Male,Bengaluru,Savings,Mass Retail,2024-09-13,183406.25
+CUST0158,Customer_0158,45,Female,Bengaluru,Savings,Mass Retail,2021-05-06,200856.89
+CUST0159,Customer_0159,64,Female,Kolkata,Savings,Mass Retail,2023-04-11,38520.56
+CUST0160,Customer_0160,30,Female,Bengaluru,Savings,Corporate,2024-08-01,184395.1
+CUST0161,Customer_0161,41,Female,Delhi,Current,Corporate,2024-03-27,124909.12
+CUST0162,Customer_0162,35,Female,Kolkata,Current,Mass Retail,2022-08-31,231685.84
+CUST0163,Customer_0163,43,Female,Mumbai,Savings,Mass Retail,2021-04-15,77850.51
+CUST0164,Customer_0164,68,Male,Mumbai,Salary,Senior Citizen,2024-06-29,211914.6
+CUST0165,Customer_0165,38,Female,Delhi,Current,Mass Retail,2023-10-25,34538.89
+CUST0166,Customer_0166,54,Female,Bengaluru,Savings,Mass Retail,2025-05-28,82246.13
+CUST0167,Customer_0167,69,Female,Delhi,Current,Affluent,2024-02-29,155886.48
+CUST0168,Customer_0168,22,Male,Chennai,Savings,Student,2022-04-28,99071.15
+CUST0169,Customer_0169,52,Female,Pune,Savings,Senior Citizen,2024-03-16,14211.21
+CUST0170,Customer_0170,64,Female,Chennai,NRI,Senior Citizen,2022-12-28,87410.76
+CUST0171,Customer_0171,40,Female,Kolkata,Savings,Mass Retail,2024-08-16,180310.56
+CUST0172,Customer_0172,57,Male,Kolkata,NRI,Mass Retail,2023-04-11,100949.38
+CUST0173,Customer_0173,24,Male,Pune,Salary,Mass Retail,2023-07-27,245670.98
+CUST0174,Customer_0174,66,Female,Chennai,NRI,Senior Citizen,2023-05-26,61759.57
+CUST0175,Customer_0175,40,Female,Kolkata,Salary,Mass Retail,2022-06-01,48249.37
+CUST0176,Customer_0176,46,Male,Pune,Salary,Student,2025-05-13,242430.14
+CUST0177,Customer_0177,69,Male,Bengaluru,Savings,Mass Retail,2024-05-13,190768.43
+CUST0178,Customer_0178,37,Male,Hyderabad,Savings,Mass Retail,2022-06-19,150270.28
+CUST0179,Customer_0179,34,Female,Mumbai,Savings,Mass Retail,2021-03-24,222743.28
+CUST0180,Customer_0180,45,Female,Kolkata,Savings,Corporate,2021-08-17,26311.76
+CUST0181,Customer_0181,44,Male,Kolkata,Current,Mass Retail,2023-01-04,24856.32
+CUST0182,Customer_0182,68,Female,Kolkata,Salary,Affluent,2024-11-24,131439.36
+CUST0183,Customer_0183,71,Female,Mumbai,Current,Affluent,2021-12-01,220264.35
+CUST0184,Customer_0184,39,Female,Kolkata,Savings,Mass Retail,2023-05-17,210068.27
+CUST0185,Customer_0185,45,Female,Kolkata,Current,Mass Retail,2025-02-23,220813.34
+CUST0186,Customer_0186,71,Female,Kolkata,Salary,Mass Retail,2021-03-14,44386.17
+CUST0187,Customer_0187,56,Female,Delhi,Savings,Mass Retail,2021-04-09,156147.1
+CUST0188,Customer_0188,69,Female,Kolkata,Savings,Mass Retail,2024-07-06,196062.12
+CUST0189,Customer_0189,26,Male,Kolkata,Savings,Student,2021-07-31,159992.36
+CUST0190,Customer_0190,50,Female,Hyderabad,Savings,Senior Citizen,2021-10-27,78736.07
+CUST0191,Customer_0191,37,Female,Delhi,Savings,Mass Retail,2022-05-19,16206.8
+CUST0192,Customer_0192,70,Female,Delhi,Savings,Affluent,2022-12-01,190774.48
+CUST0193,Customer_0193,27,Male,Hyderabad,Savings,Student,2024-04-03,172407.37
+CUST0194,Customer_0194,46,Male,Mumbai,Salary,Mass Retail,2021-05-15,45087.84
+CUST0195,Customer_0195,49,Female,Kolkata,Savings,Senior Citizen,2022-08-25,37177.11
+CUST0196,Customer_0196,23,Female,Kolkata,Savings,Corporate,2023-02-18,161438.86
+CUST0197,Customer_0197,26,Female,Mumbai,Savings,Mass Retail,2022-12-15,61338.88
+CUST0198,Customer_0198,55,Male,Delhi,Savings,Student,2024-12-10,138092.04
+CUST0199,Customer_0199,66,Male,Kolkata,Savings,Affluent,2021-03-03,191450.88
+CUST0200,Customer_0200,23,Female,Mumbai,Salary,Corporate,2023-01-02,200151.64
+CUST0201,Customer_0201,45,Male,Bengaluru,Current,Mass Retail,2024-02-01,54128.56
+CUST0202,Customer_0202,42,Female,Kolkata,Salary,Mass Retail,2023-07-16,7847.03
+CUST0203,Customer_0203,38,Female,Mumbai,NRI,Senior Citizen,2025-06-25,175270.56
+CUST0204,Customer_0204,53,Female,Chennai,Current,Senior Citizen,2021-03-12,64301.03
+CUST0205,Customer_0205,66,Male,Bengaluru,Current,Senior Citizen,2023-07-23,195072.16
+CUST0206,Customer_0206,70,Male,Bengaluru,Savings,Mass Retail,2023-11-25,24251.73
+CUST0207,Customer_0207,42,Male,Pune,Savings,Senior Citizen,2025-02-13,54036.81
+CUST0208,Customer_0208,64,Male,Bengaluru,Current,Mass Retail,2023-05-24,156068.12
+CUST0209,Customer_0209,51,Female,Delhi,Salary,Senior Citizen,2021-11-02,196938.57
+CUST0210,Customer_0210,67,Female,Kolkata,Salary,Affluent,2021-11-06,197038.98
+CUST0211,Customer_0211,23,Male,Kolkata,Savings,Senior Citizen,2022-09-04,65540.29
+CUST0212,Customer_0212,33,Male,Bengaluru,Savings,Affluent,2023-08-21,49618.89
+CUST0213,Customer_0213,52,Male,Bengaluru,Current,Mass Retail,2021-09-29,137907.27
+CUST0214,Customer_0214,23,Male,Mumbai,Savings,Mass Retail,2022-02-21,68132.31
+CUST0215,Customer_0215,32,Male,Pune,Savings,Student,2023-04-23,89754.07
+CUST0216,Customer_0216,64,Female,Bengaluru,Savings,Affluent,2024-05-12,12201.64
+CUST0217,Customer_0217,54,Male,Chennai,Salary,Mass Retail,2023-06-12,150125.83
+CUST0218,Customer_0218,32,Male,Mumbai,Salary,Mass Retail,2023-05-04,180377.12
+CUST0219,Customer_0219,68,Female,Bengaluru,Savings,Affluent,2024-09-16,214324.35
+CUST0220,Customer_0220,65,Male,Kolkata,Savings,Affluent,2024-11-17,93012.18
+CUST0221,Customer_0221,22,Male,Delhi,Savings,Mass Retail,2022-04-06,165900.48
+CUST0222,Customer_0222,21,Female,Kolkata,NRI,Affluent,2021-08-17,221508.87
+CUST0223,Customer_0223,34,Male,Mumbai,Current,Mass Retail,2025-02-23,65935.0
+CUST0224,Customer_0224,63,Female,Kolkata,Savings,Mass Retail,2022-06-01,185418.49
+CUST0225,Customer_0225,57,Female,Hyderabad,Current,Mass Retail,2021-09-14,217726.46
+CUST0226,Customer_0226,64,Female,Kolkata,NRI,Mass Retail,2021-11-27,234468.39
+CUST0227,Customer_0227,49,Female,Kolkata,Savings,Mass Retail,2022-04-08,129272.53
+CUST0228,Customer_0228,34,Female,Mumbai,Savings,Senior Citizen,2025-03-02,238193.89
+CUST0229,Customer_0229,70,Female,Bengaluru,Savings,Affluent,2022-12-30,168381.74
+CUST0230,Customer_0230,40,Male,Kolkata,Savings,Corporate,2023-01-26,169990.95
+CUST0231,Customer_0231,70,Male,Delhi,Savings,Mass Retail,2021-05-09,48401.7
+CUST0232,Customer_0232,54,Female,Pune,Savings,Mass Retail,2022-04-24,208564.91
+CUST0233,Customer_0233,67,Female,Kolkata,Salary,Senior Citizen,2023-04-27,152149.34
+CUST0234,Customer_0234,51,Female,Mumbai,Current,Mass Retail,2022-02-08,44025.42
+CUST0235,Customer_0235,26,Male,Chennai,NRI,Senior Citizen,2023-11-25,75727.97
+CUST0236,Customer_0236,31,Female,Mumbai,Savings,Senior Citizen,2021-06-19,225837.03
+CUST0237,Customer_0237,33,Female,Mumbai,Salary,Mass Retail,2023-04-06,164023.29
+CUST0238,Customer_0238,41,Male,Mumbai,Savings,Senior Citizen,2023-03-31,139382.43
+CUST0239,Customer_0239,53,Male,Mumbai,Savings,Mass Retail,2023-02-20,46268.87
+CUST0240,Customer_0240,34,Female,Mumbai,Savings,Student,2023-04-12,212556.0
+CUST0241,Customer_0241,48,Male,Mumbai,Savings,Mass Retail,2021-11-27,65287.07
+CUST0242,Customer_0242,56,Female,Delhi,Salary,Senior Citizen,2023-01-27,132702.36
+CUST0243,Customer_0243,41,Male,Kolkata,Current,Student,2023-05-05,165399.8
+CUST0244,Customer_0244,71,Male,Pune,Savings,Mass Retail,2022-11-15,67910.26
+CUST0245,Customer_0245,66,Male,Hyderabad,Savings,Mass Retail,2021-07-23,180820.77
+CUST0246,Customer_0246,22,Male,Mumbai,Savings,Mass Retail,2021-09-30,215556.87
+CUST0247,Customer_0247,59,Female,Delhi,Savings,Affluent,2024-09-11,229849.36
+CUST0248,Customer_0248,40,Male,Hyderabad,Current,Mass Retail,2021-09-19,32514.56
+CUST0249,Customer_0249,33,Female,Hyderabad,Salary,Mass Retail,2024-02-01,163418.45
+CUST0250,Customer_0250,44,Male,Hyderabad,Salary,Mass Retail,2022-04-15,67633.02
