@@ -8,6 +8,10 @@ How can a retail bank understand customer transaction behavior, monitor cash inf
 
 ---
 
+## Dashboard Preview
+![Banking Transaction Performance Overview Dashboard](images/dashboard_screenshot.png)
+
+---
 ## Repository Structure
 
 ```text
